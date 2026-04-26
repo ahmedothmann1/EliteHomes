@@ -1,0 +1,383 @@
+/* todo ========> Global style <======== */
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 79px;
+}
+
+body {
+    margin: 0;
+    font-family: "Nunito", sans-serif;
+}
+
+a,
+span,
+input {
+    display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+img {
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 24px;
+}
+
+h3 {
+    line-height: 1.2;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--color-gray-900);
+    margin-bottom: 24px;
+}
+
+h4 {
+    color: var(--color-gray-900);
+    font-weight: 700;
+    margin-bottom: 8px;
+
+}
+
+::selection {
+    background-color: #a684ff;
+    color: var(--color-white);
+}
+
+.no-resize {
+    resize: none;
+}
+
+.p-60 {
+    padding-block: 60px;
+}
+
+.p-32 {
+    padding: 32px;
+}
+
+.properties-bg {
+    background-color: #f9fafb;
+}
+
+/* ~ ===========> START COLORS <================ */
+:root {
+    /* RED COLORS */
+    --color-red-400: oklch(70.4% .191 22.216);
+    --color-red-500: oklch(63.7% .237 25.331);
+    --color-red-600: oklch(57.7% .245 27.325);
+    --color-red-800: oklch(44.4% .177 26.899);
+    --color-pink-600: oklch(59.2% .249 .584);
+    --color-fuchsia-300: oklch(83.3% .145 321.434);
+    /* ORANGE COLORS */
+    --color-yellow-100: oklch(97.3% .071 103.193);
+    --color-yellow-600: oklch(68.1% .162 75.834);
+    --color-orange-100: oklch(95.4% .038 75.164);
+    --color-orange-500: oklch(70.5% .213 47.604);
+    --color-orange-600: oklch(64.6% .222 41.116);
+    --color-orange-700: #e17100;
+    --color-amber-400: oklch(82.8% .189 84.429);
+    --color-amber-500: oklch(76.9% .188 70.08);
+    /* GREENS COLORS */
+    --color-green-50: oklch(98.2% .018 155.826);
+    --color-green-100: oklch(96.2% .044 156.743);
+    --color-green-400: oklch(79.2% .209 151.711);
+    --color-green-500: oklch(72.3% .219 149.579);
+    --color-green-200: oklch(92.5% .084 155.995);
+    --color-green-700: #00a63e;
+    --color-green-600: oklch(62.7% .194 149.214);
+    --color-green-800: oklch(44.8% .119 151.328);
+    /* BLUE COLORS */
+    --color-blue-50: oklch(97% .014 254.604);
+    --color-blue-100: oklch(93.2% .032 255.585);
+    --color-blue-500: oklch(62.3% .214 259.815);
+    --color-blue-600: oklch(54.6% .245 262.881);
+    --color-blue-700: oklch(48.8% .243 264.376);
+    --color-blue-800: oklch(42.4% .199 265.638);
+    --color-blue-900: oklch(37.9% .146 265.522);
+    --color-indigo-50: oklch(96.2% .018 272.314);
+    --color-indigo-100: oklch(93% .034 272.788);
+    --color-indigo-500: oklch(58.5% .233 277.117);
+    --color-indigo-600: oklch(51.1% .262 276.966);
+    --color-indigo-700: oklch(45.7% .24 277.023);
+    --color-indigo-800: oklch(39.8% .195 277.366);
+    --color-brand-accent-blue: #3b82f6;
+    --color-indigo-300: oklch(78.5% .115 274.713);
+    /* PURPLE COLORS */
+    --color-violet-200: oklch(89.4% .057 293.283);
+    --color-violet-900: oklch(38% .189 293.745);
+    --color-violet-600: oklch(54.1% .281 293.009);
+    --color-violet-700: oklch(49.1% .27 292.581);
+    --color-violet-500: oklch(60.6% .25 292.717);
+    --color-violet-300: oklch(81.1% .111 293.571);
+    --color-violet-50: oklch(96.9% .016 293.756);
+    --color-violet-100: oklch(94.3% .029 294.588);
+    --color-purple-200: oklch(90.2% .063 306.703);
+    --color-purple-100: oklch(94.6% .033 307.174);
+    --color-purple-700: oklch(49.6% .265 301.924);
+    --color-purple-600: oklch(55.8% .288 302.321);
+    --color-purple-900: oklch(38.1% .176 304.987);
+    --color-purple-500: oklch(62.7% .265 303.9);
+    --color-purple-300: oklch(82.7% .119 306.383);
+    /* Neutral Colors */
+    --color-gray-50: oklch(98.5% .002 247.839);
+    --color-gray-100: oklch(96.7% .003 264.542);
+    --color-gray-200: oklch(92.8% .006 264.531);
+    --color-gray-300: oklch(87.2% .01 258.338);
+    --color-gray-400: oklch(70.7% .022 261.325);
+    --color-gray-500: oklch(55.1% .027 264.364);
+    --color-gray-600: oklch(44.6% .03 256.802);
+    --color-gray-700: oklch(37.3% .034 259.733);
+    --color-gray-900: oklch(21% .034 264.665);
+    --color-slate-200: oklch(92.9% .013 255.508);
+    --color-slate-800: oklch(27.9% .041 260.031);
+    /* Base Colors */
+    --color-white: #fff;
+    --black-color: #000;
+    --transition-base: 0.3s all;
+}
+
+.color-violet-400 {
+    color: var(--color-violet-600);
+}
+
+.color-pink-600 {
+    color: var(--color-pink-600);
+}
+
+.color-violet-100 {
+    color: var(--color-violet-100);
+}
+
+.first-color {
+    background-color: #f8f6ff;
+}
+
+.secondary-color {
+    background-color: #f3fef4;
+}
+
+.third-color {
+    background-color: #fbf7ff;
+}
+
+.color-indigo-600 {
+    color: var(--color-indigo-600);
+}
+
+.color-purple-600 {
+    color: var(--color-purple-600);
+}
+
+.color-violet-600 {
+    color: var(--color-violet-600);
+}
+
+.color-gray-600 {
+    color: var(--color-gray-600);
+}
+
+.color-violet-200 {
+    color: var(--color-violet-200);
+}
+
+.color-gray-500 {
+    color: var(--color-gray-500);
+}
+
+.color-gray-900 {
+    color: var(--color-gray-900);
+}
+
+.color-red-400 {
+    color: var(--color-red-400);
+}
+
+.color-violet-300 {
+    color: var(--color-violet-300);
+}
+
+.color-green-600 {
+    color: var(--color-green-600);
+}
+
+.bg-green-600 {
+    background-color: var(--color-green-600);
+}
+
+.bg-orange-700 {
+    background-color: #e17100;
+}
+
+.bg-main-color {
+    background-color: var(--main-color);
+}
+
+/* ~ ===========> END COLORS <================ */
+/*! ========> START FONT WEIGHT <========= */
+.fw-700 {
+    font-weight: 700;
+}
+
+.fw-600 {
+    font-weight: 600;
+}
+
+/*! ========> END FONT WEIGHT <========= */
+/*^ ========> START FONT SIZE <========= */
+.fs-18 {
+    font-size: 18px;
+}
+
+.fs-20 {
+    font-size: 20px;
+}
+
+.fs-26 {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.fs-24 {
+    font-size: 24px;
+}
+
+.fs-14 {
+    font-size: 14px;
+}
+
+.fs-18 {
+    font-size: 18px;
+}
+
+.fs-13 {
+    font-size: 14px;
+}
+
+/*^ ========> EMD FONT SIZE <========= */
+/* START BUTTONS */
+.button-shape {
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 16px 32px;
+    font-size: 16px;
+    transition: all 0.3s;
+    font-weight: 600;
+    margin-top: 32px;
+}
+
+/*END BUTTONS*/
+/*START TITLE */
+.title-shape {
+    background-color: #f8f5ff;
+    border: 2px solid #ddd6ff;
+    color: var(--color-violet-700);
+    padding: 8px 20px;
+    position: relative;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.title-shape::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 110%;
+    background-image: linear-gradient(to left, transparent, #854ef2, #854ef2);
+    width: 60px;
+    height: 2px;
+}
+
+.title-shape::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 110%;
+    background-image: linear-gradient(to right, transparent, #854ef2, #854ef2);
+    width: 60px;
+    height: 2px;
+}
+
+#clientStories .title-shape::before {
+    background-image: linear-gradient(to right, transparent, var(--color-amber-500));
+}
+
+#clientStories .title-shape::after {
+    background-image: linear-gradient(to left, transparent, var(--color-amber-500), #854ef2);
+}
+
+#clientStories h2 {
+    color: var(--color-white);
+}
+
+.title p {
+    color: var(--color-gray-600);
+    font-size: 20px;
+    max-width: 672px;
+    margin: auto;
+    margin-bottom: 64px;
+}
+
+#clientStories .title p {
+    color: var(--color-violet-200);
+}
+
+#helpCenter .title p {
+    color: var(--color-gray-600);
+    max-width: 672px;
+    font-size: 20px;
+}
+
+.title h2 {
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.title h2.heading-shadow {
+    margin-top: 20px;
+    margin-bottom: 24px;
+    color: transparent;
+    background-clip: text;
+    background-image: linear-gradient(to right, rgb(124, 58, 237) 0%, rgb(147, 51, 234) 45%, rgb(245, 158, 11) 70%, rgb(255, 187, 70) 100%);
+}
+
+.header-description-two {
+    font-size: 20px;
+    font-weight: 400;
+    max-width: 672px;
+    color: var(--color-gray-600);
+}
+
+/*END TITLE */
+
+/* todo ========> END Global style <======== */
